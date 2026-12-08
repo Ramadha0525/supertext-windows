@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b0d12">
+    <title>Supertext</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="app-chrome">
+      <div class="titlebar">
+        <div class="brand drag-region">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M7 8.5h11.3a6.7 6.7 0 0 1 0 13.4H13v4.2H7V8.5Z" fill="currentColor"/>
+              <path d="M13 14h6.2a1.2 1.2 0 1 1 0 2.4H13V14Z" fill="#10131A"/>
+            </svg>
+          </div>
+          <div class="brand-copy">
+            <span class="brand-name">Supertext</span>
+            <span class="brand-caption">DESKTOP WORKSPACE</span>
+          </div>
+        </div>
+
+        <div class="window-actions">
+          <button class="window-button" type="button" aria-label="Minimalkan" title="Minimalkan" data-action="minimize">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10"/></svg>
+          </button>
+          <button class="window-button" type="button" aria-label="Maksimalkan atau pulihkan" title="Maksimalkan atau pulihkan" data-action="toggleMaximize">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="3.5" width="9" height="9"/></svg>
+          </button>
+          <button class="window-button close-button" type="button" aria-label="Tutup" title="Tutup" data-action="close">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8m0-8-8 8"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="navigation">
+          <button class="icon-button" type="button" aria-label="Kembali" title="Kembali" data-action="back" disabled>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m11.8 4.5-5.5 5.5 5.5 5.5M6.7 10h8"/></svg>
+          </button>
+          <button class="icon-button" type="button" aria-label="Maju" title="Maju" data-action="forward" disabled>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m8.2 4.5 5.5 5.5-5.5 5.5m5.1-5.5h-8"/></svg>
+          </button>
+          <button class="icon-button" type="button" aria-label="Muat ulang" title="Muat ulang" data-action="reload">
+            <svg class="reload-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M16 9a6 6 0 1 0 .1 2M16 4v5h-5"/></svg>
+          </button>
+        </div>
+
+        <div class="address-bar" aria-label="Alamat situs">
+          <span class="secure-icon" aria-hidden="true">
+            <svg viewBox="0 0 16 16"><rect x="3.5" y="7" width="9" height="6.5" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>
+          </span>
+          <span class="address-domain">app.getsupertext.com</span>
+          <span class="address-divider"></span>
+          <span class="address-label">Workspace</span>
+          <span class="connection"><i></i> Aman</span>
+        </div>
+
+        <div class="toolbar-actions">
+          <button class="icon-button home-button" type="button" aria-label="Beranda Supertext" title="Beranda Supertext" data-action="home">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3.5 9 6.5-5.5L16.5 9v7h-5v-4h-3v4h-5V9Z"/></svg>
+          </button>
+          <button class="open-browser" type="button" data-action="openBrowser">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9 3h4v4M13 3 7 9"/><path d="M11 9v3.5a.5.5 0 0 1-.5.5h-7a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5H7"/></svg>
+            <span>Buka di browser</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="loading-track" aria-hidden="true"><div class="loading-bar"></div></div>
+    <main class="web-content" aria-label="Supertext workspace"></main>
+    <script src="renderer.js"></script>
+  </body>
+</html>
