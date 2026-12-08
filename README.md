@@ -2,13 +2,6 @@
 
 Aplikasi desktop Windows untuk membuka [app.getsupertext.com](https://app.getsupertext.com/) dengan frame dan kontrol navigasi khusus.
 
-## Jalankan paket portable
-
-1. Ekstrak `release/Supertext-Windows-x64.zip`.
-2. Buka `Supertext-Portable/Supertext.exe`.
-
-Perlu koneksi internet. Sesi login dan data situs disimpan di profil Electron lokal pada komputer ini.
-
 ## Jalankan dari source
 
 Persyaratan: Windows 10 atau lebih baru, Node.js 20.19+ atau 22.12+, dan npm.
@@ -17,6 +10,8 @@ Persyaratan: Windows 10 atau lebih baru, Node.js 20.19+ atau 22.12+, dan npm.
 npm install
 npm start
 ```
+
+Perlu koneksi internet. Sesi login dan data situs disimpan di profil Electron lokal pada komputer ini.
 
 ## Lanjutkan di GitHub Codespaces
 
