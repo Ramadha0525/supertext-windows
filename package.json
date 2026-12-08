@@ -1,0 +1,41 @@
+{
+  "name": "supertext-desktop",
+  "version": "1.0.0",
+  "description": "A polished Windows desktop web app for Supertext",
+  "main": "src/main.js",
+  "author": "Supertext Desktop",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.1"
+  },
+  "build": {
+    "appId": "com.supertext.desktop",
+    "productName": "Supertext",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  },
+  "allowScripts": {
+    "electron@37.10.3": true,
+    "electron-winstaller@5.4.0": true
+  }
+}
